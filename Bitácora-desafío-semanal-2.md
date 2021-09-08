@@ -1,4 +1,4 @@
-Enfrenté el desafío de buena manera, a pesar de que lo hice a última hora, no me tomó tanto tiempo, y logré entender algo de GitHub.
+Enfrenté el desafío de buena manera (a pesar de que lo hice a última hora), no me tomó tanto tiempo, y me ayudó a entender algo de GitHub.
 Los conceptos vistos en clases fueron de bastante utilidad, porque estos me ayudaron a tener una base de lo que apliqué.
 Lo más complejo de este desafío fue crear la cuenta de GitHub, y aprender los comandos para guardar cosas en GitHub, esto lo pude desarrollar viendo la grabación de la clase de capacitación.
 Realicé todo lo que pedía el desafío:)
