@@ -1,0 +1,4 @@
+Enfrenté el desafío de buena forma, me llevó más tiempo del que pensaba, pero pude lograr terminarlo.
+Lo que más me costó fue entender las funciones de la librería cv2, en particular inRange() porque no leía ningún color en el formato HSV, y findContours() porque no entendía que entregaba, para resolver mi problema con inRange() terminé usando la escala BGR ya que me funcionó antes usando ensayo y error en el código, y para resolver mi error con findContours() vi un ejemplo que estaba haciendo un Capacitador en un canal de Discord.
+Alcancé a realizar completamente el desafío:)
+Logré aprender bastante sobre uno de los métodos de visión computacional que se basa en los colores de las imágenes. Con ello aprendí que se usan traducciones numéricas para el análisis computacional de los colores (RGB, HSV, BGR, etc).
